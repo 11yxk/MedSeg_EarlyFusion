@@ -1,7 +1,8 @@
 # MedSeg_EarlyFusion
 
 
-Pytorch implementation of paper '' A Text-Image Fusion Method with Data Augmentation Capabilities for Referring Medical Image Segmentation '', the code will be updataed progressively.
+Pytorch implementation of paper '' A Text-Image Fusion Method with Data Augmentation Capabilities for Referring Medical Image Segmentation ''.
+The extended version can be found at [EFSeg](https://github.com/11yxk/EarlyFusion_MedSeg)
 
 
 # Data Preparation
