@@ -1,5 +1,5 @@
 
-The extended version can be found at [EFSeg](https://github.com/11yxk/EarlyFusion_MedSeg)
+# The extended version can be found at [EFSeg](https://github.com/11yxk/EarlyFusion_MedSeg)
 
 
 
